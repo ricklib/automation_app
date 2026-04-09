@@ -1,0 +1,12 @@
+C:\Users\rickv\source\repos\AutomationApp\AutomationBE\bin\Debug\net8.0\AutomationBE.deps.json
+C:\Users\rickv\source\repos\AutomationApp\AutomationBE\bin\Debug\net8.0\AutomationBE.dll
+C:\Users\rickv\source\repos\AutomationApp\AutomationBE\bin\Debug\net8.0\AutomationBE.pdb
+C:\Users\rickv\source\repos\AutomationApp\AutomationBE\obj\Debug\net8.0\AutomationBE.csproj.AssemblyReference.cache
+C:\Users\rickv\source\repos\AutomationApp\AutomationBE\obj\Debug\net8.0\AutomationBE.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rickv\source\repos\AutomationApp\AutomationBE\obj\Debug\net8.0\AutomationBE.AssemblyInfoInputs.cache
+C:\Users\rickv\source\repos\AutomationApp\AutomationBE\obj\Debug\net8.0\AutomationBE.AssemblyInfo.cs
+C:\Users\rickv\source\repos\AutomationApp\AutomationBE\obj\Debug\net8.0\AutomationBE.csproj.CoreCompileInputs.cache
+C:\Users\rickv\source\repos\AutomationApp\AutomationBE\obj\Debug\net8.0\AutomationBE.dll
+C:\Users\rickv\source\repos\AutomationApp\AutomationBE\obj\Debug\net8.0\refint\AutomationBE.dll
+C:\Users\rickv\source\repos\AutomationApp\AutomationBE\obj\Debug\net8.0\AutomationBE.pdb
+C:\Users\rickv\source\repos\AutomationApp\AutomationBE\obj\Debug\net8.0\ref\AutomationBE.dll

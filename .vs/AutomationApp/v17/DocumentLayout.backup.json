@@ -1,0 +1,244 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rickv\\source\\repos\\AutomationApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0905A1F5-66DB-41ED-97E5-522E48781ECF}|AutomationAPI\\AutomationAPI.csproj|c:\\users\\rickv\\source\\repos\\automationapp\\automationapi\\.dockerignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{0905A1F5-66DB-41ED-97E5-522E48781ECF}|AutomationAPI\\AutomationAPI.csproj|solutionrelative:automationapi\\.dockerignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{791D9CD7-2CDA-4AC1-B0AB-A3A7D46AA407}|AutomationFE\\AutomationFE.csproj|c:\\users\\rickv\\source\\repos\\automationapp\\automationfe\\.dockerignore||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{791D9CD7-2CDA-4AC1-B0AB-A3A7D46AA407}|AutomationFE\\AutomationFE.csproj|solutionrelative:automationfe\\.dockerignore||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0905A1F5-66DB-41ED-97E5-522E48781ECF}|AutomationAPI\\AutomationAPI.csproj|c:\\users\\rickv\\source\\repos\\automationapp\\automationapi\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{0905A1F5-66DB-41ED-97E5-522E48781ECF}|AutomationAPI\\AutomationAPI.csproj|solutionrelative:automationapi\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{791D9CD7-2CDA-4AC1-B0AB-A3A7D46AA407}|AutomationFE\\AutomationFE.csproj|c:\\users\\rickv\\source\\repos\\automationapp\\automationfe\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{791D9CD7-2CDA-4AC1-B0AB-A3A7D46AA407}|AutomationFE\\AutomationFE.csproj|solutionrelative:automationfe\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{791D9CD7-2CDA-4AC1-B0AB-A3A7D46AA407}|AutomationFE\\AutomationFE.csproj|c:\\users\\rickv\\source\\repos\\automationapp\\automationfe\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{791D9CD7-2CDA-4AC1-B0AB-A3A7D46AA407}|AutomationFE\\AutomationFE.csproj|solutionrelative:automationfe\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{791D9CD7-2CDA-4AC1-B0AB-A3A7D46AA407}|AutomationFE\\AutomationFE.csproj|c:\\users\\rickv\\source\\repos\\automationapp\\automationfe\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{791D9CD7-2CDA-4AC1-B0AB-A3A7D46AA407}|AutomationFE\\AutomationFE.csproj|solutionrelative:automationfe\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0905A1F5-66DB-41ED-97E5-522E48781ECF}|AutomationAPI\\AutomationAPI.csproj|c:\\users\\rickv\\source\\repos\\automationapp\\automationapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0905A1F5-66DB-41ED-97E5-522E48781ECF}|AutomationAPI\\AutomationAPI.csproj|solutionrelative:automationapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0905A1F5-66DB-41ED-97E5-522E48781ECF}|AutomationAPI\\AutomationAPI.csproj|c:\\users\\rickv\\source\\repos\\automationapp\\automationapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0905A1F5-66DB-41ED-97E5-522E48781ECF}|AutomationAPI\\AutomationAPI.csproj|solutionrelative:automationapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0905A1F5-66DB-41ED-97E5-522E48781ECF}|AutomationAPI\\AutomationAPI.csproj|c:\\users\\rickv\\source\\repos\\automationapp\\automationapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0905A1F5-66DB-41ED-97E5-522E48781ECF}|AutomationAPI\\AutomationAPI.csproj|solutionrelative:automationapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7EA9FC1-464E-4B79-96ED-91012C13145D}|AutomationBE\\AutomationBE.csproj|c:\\users\\rickv\\source\\repos\\automationapp\\automationbe\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7EA9FC1-464E-4B79-96ED-91012C13145D}|AutomationBE\\AutomationBE.csproj|solutionrelative:automationbe\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0905A1F5-66DB-41ED-97E5-522E48781ECF}|AutomationAPI\\AutomationAPI.csproj|c:\\users\\rickv\\source\\repos\\automationapp\\automationapi\\controllers\\databasecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0905A1F5-66DB-41ED-97E5-522E48781ECF}|AutomationAPI\\AutomationAPI.csproj|solutionrelative:automationapi\\controllers\\databasecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{791D9CD7-2CDA-4AC1-B0AB-A3A7D46AA407}|AutomationFE\\AutomationFE.csproj|c:\\users\\rickv\\source\\repos\\automationapp\\automationfe\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{791D9CD7-2CDA-4AC1-B0AB-A3A7D46AA407}|AutomationFE\\AutomationFE.csproj|solutionrelative:automationfe\\components\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0905A1F5-66DB-41ED-97E5-522E48781ECF}|AutomationAPI\\AutomationAPI.csproj|c:\\users\\rickv\\source\\repos\\automationapp\\automationapi\\automationapi.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{0905A1F5-66DB-41ED-97E5-522E48781ECF}|AutomationAPI\\AutomationAPI.csproj|solutionrelative:automationapi\\automationapi.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": ".dockerignore",
+              "DocumentMoniker": "C:\\Users\\rickv\\source\\repos\\AutomationApp\\AutomationAPI\\.dockerignore",
+              "RelativeDocumentMoniker": "AutomationAPI\\.dockerignore",
+              "ToolTip": "C:\\Users\\rickv\\source\\repos\\AutomationApp\\AutomationAPI\\.dockerignore",
+              "RelativeToolTip": "AutomationAPI\\.dockerignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwcAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-09T09:18:28.023Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": ".dockerignore",
+              "DocumentMoniker": "C:\\Users\\rickv\\source\\repos\\AutomationApp\\AutomationFE\\.dockerignore",
+              "RelativeDocumentMoniker": "AutomationFE\\.dockerignore",
+              "ToolTip": "C:\\Users\\rickv\\source\\repos\\AutomationApp\\AutomationFE\\.dockerignore",
+              "RelativeToolTip": "AutomationFE\\.dockerignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-09T09:17:41.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\Users\\rickv\\source\\repos\\AutomationApp\\AutomationAPI\\Dockerfile",
+              "RelativeDocumentMoniker": "AutomationAPI\\Dockerfile",
+              "ToolTip": "C:\\Users\\rickv\\source\\repos\\AutomationApp\\AutomationAPI\\Dockerfile",
+              "RelativeToolTip": "AutomationAPI\\Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-09T09:06:55.183Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\Users\\rickv\\source\\repos\\AutomationApp\\AutomationFE\\Dockerfile",
+              "RelativeDocumentMoniker": "AutomationFE\\Dockerfile",
+              "ToolTip": "C:\\Users\\rickv\\source\\repos\\AutomationApp\\AutomationFE\\Dockerfile",
+              "RelativeToolTip": "AutomationFE\\Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-09T09:06:26.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\rickv\\source\\repos\\AutomationApp\\AutomationFE\\appsettings.json",
+              "RelativeDocumentMoniker": "AutomationFE\\appsettings.json",
+              "ToolTip": "C:\\Users\\rickv\\source\\repos\\AutomationApp\\AutomationFE\\appsettings.json",
+              "RelativeToolTip": "AutomationFE\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-09T09:03:37.535Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DatabaseController.cs",
+              "DocumentMoniker": "C:\\Users\\rickv\\source\\repos\\AutomationApp\\AutomationAPI\\Controllers\\DatabaseController.cs",
+              "RelativeDocumentMoniker": "AutomationAPI\\Controllers\\DatabaseController.cs",
+              "ToolTip": "C:\\Users\\rickv\\source\\repos\\AutomationApp\\AutomationAPI\\Controllers\\DatabaseController.cs",
+              "RelativeToolTip": "AutomationAPI\\Controllers\\DatabaseController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvxgAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T08:51:23.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\rickv\\source\\repos\\AutomationApp\\AutomationAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "AutomationAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\rickv\\source\\repos\\AutomationApp\\AutomationAPI\\appsettings.json",
+              "RelativeToolTip": "AutomationAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-09T08:50:56.554Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DatabaseService.cs",
+              "DocumentMoniker": "C:\\Users\\rickv\\source\\repos\\AutomationApp\\AutomationBE\\DatabaseService.cs",
+              "RelativeDocumentMoniker": "AutomationBE\\DatabaseService.cs",
+              "ToolTip": "C:\\Users\\rickv\\source\\repos\\AutomationApp\\AutomationBE\\DatabaseService.cs",
+              "RelativeToolTip": "AutomationBE\\DatabaseService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T08:50:46.094Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\rickv\\source\\repos\\AutomationApp\\AutomationFE\\Program.cs",
+              "RelativeDocumentMoniker": "AutomationFE\\Program.cs",
+              "ToolTip": "C:\\Users\\rickv\\source\\repos\\AutomationApp\\AutomationFE\\Program.cs",
+              "RelativeToolTip": "AutomationFE\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T08:49:59.146Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\rickv\\source\\repos\\AutomationApp\\AutomationAPI\\Program.cs",
+              "RelativeDocumentMoniker": "AutomationAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\rickv\\source\\repos\\AutomationApp\\AutomationAPI\\Program.cs",
+              "RelativeToolTip": "AutomationAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T08:48:32.917Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\rickv\\source\\repos\\AutomationApp\\AutomationAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "AutomationAPI\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\rickv\\source\\repos\\AutomationApp\\AutomationAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "AutomationAPI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-09T08:45:31.979Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AutomationAPI",
+              "DocumentMoniker": "C:\\Users\\rickv\\source\\repos\\AutomationApp\\AutomationAPI\\AutomationAPI.csproj",
+              "RelativeDocumentMoniker": "AutomationAPI\\AutomationAPI.csproj",
+              "ToolTip": "C:\\Users\\rickv\\source\\repos\\AutomationApp\\AutomationAPI\\AutomationAPI.csproj",
+              "RelativeToolTip": "AutomationAPI\\AutomationAPI.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-09T08:45:29.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Home.razor",
+              "DocumentMoniker": "C:\\Users\\rickv\\source\\repos\\AutomationApp\\AutomationFE\\Components\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "AutomationFE\\Components\\Pages\\Home.razor",
+              "ToolTip": "C:\\Users\\rickv\\source\\repos\\AutomationApp\\AutomationFE\\Components\\Pages\\Home.razor",
+              "RelativeToolTip": "AutomationFE\\Components\\Pages\\Home.razor",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAWwC0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-09T08:43:04.599Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

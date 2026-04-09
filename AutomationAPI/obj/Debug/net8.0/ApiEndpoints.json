@@ -1,0 +1,12 @@
+[
+  {
+    "ContainingType": "AutomationAPI.Controllers.DatabaseController",
+    "Method": "GetServerTime",
+    "RelativePath": "api/Database/time",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

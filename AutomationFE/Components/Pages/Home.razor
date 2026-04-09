@@ -1,0 +1,47 @@
+﻿@page "/"
+
+@using System.Net.Http.Json
+@inject HttpClient Http
+
+<PageTitle>Home</PageTitle>
+
+<h1>Hello, automation!</h1>
+
+<p>Dit is de voorbeeld frontend voor het blok Automation.</p>
+
+<p>Projectleden: Rick Vincken, Daan Ros, Silas Barendse, Bram van Wesel</p>
+
+<p>16/04/2026</p>
+
+<hr />
+
+@if (serverTime == null)
+{
+    <p><em>Loading API time...</em></p>
+}
+else
+{
+    <p><strong>API server time:</strong> @serverTime</p>
+}
+
+@code {
+    private string? serverTime;
+
+    protected override async Task OnInitializedAsync()
+    {
+        try
+        {
+            var resp = await Http.GetFromJsonAsync<ServerTimeResponse>("api/database/time");
+            serverTime = resp?.ServerTime ?? "no data";
+        }
+        catch (Exception ex)
+        {
+            serverTime = $"Error calling API: {ex.Message}";
+        }
+    }
+
+    private class ServerTimeResponse
+    {
+        public string? ServerTime { get; set; }
+    }
+}

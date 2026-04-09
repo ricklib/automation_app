@@ -1,0 +1,17 @@
+[
+  {
+    "Name": "API & FE",
+    "Projects": [
+      {
+        "Path": "AutomationFE\\AutomationFE.csproj",
+        "Action": "Start",
+        "DebugTarget": "https"
+      },
+      {
+        "Path": "AutomationAPI\\AutomationAPI.csproj",
+        "Action": "Start",
+        "DebugTarget": "https"
+      }
+    ]
+  }
+]
